@@ -55,6 +55,9 @@ REST_FRAMEWORK = {
     "DEFAULT_PERMISSION_CLASSES": [
         "rest_framework.permissions.AllowAny",
     ],
+    'DEFAULT_THROTTLE_RATES': {
+        'user': '10/hour',  # 5 requêtes par heure pour chaque utilisateur
+    }
 }
 
 SIMPLE_JWT = {
